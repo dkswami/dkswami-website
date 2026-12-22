@@ -20,14 +20,14 @@
 export type Status = 'Now' | 'In progress' | 'Planned' | 'Long-term';
 
 export const site = {
-  name: 'DK Swami',
+  name: 'DK Swami Studios',
   url: 'https://dkswami.in',
   locale: 'en_IN',
   /** ISO date of the last content review. Used for sitemap lastModified. */
-  lastReviewed: '2026-12-16',
-  title: 'DK Swami: Engineer, Founder, Storyteller',
+  lastReviewed: '2026-12-22',
+  title: 'DK Swami Studios | Video Storytelling for Creators',
   description:
-    'Engineer and founder of SciTech Industries, building industrial IoT and automation. Developing an AI-powered video-production venture, not yet launched.',
+    'DK Swami Studios is building a story-first video production workspace for creators, from raw footage to an editable long-form master and source-linked shorter cuts.',
 } as const;
 
 export const person = {
@@ -69,10 +69,10 @@ export const company = {
 };
 
 export const nav = [
-  { label: 'Venture', href: '#venture' },
+  { label: 'Workflow', href: '#venture' },
+  { label: 'Revision', href: '#approach' },
+  { label: 'Roadmap', href: '#work' },
   { label: 'Founder', href: '#founder' },
-  { label: 'Approach', href: '#approach' },
-  { label: 'Work', href: '#work' },
   { label: 'Contact', href: '#contact' },
 ] as const;
 

@@ -1,4 +1,4 @@
-import { company, person, site } from "@/content/site";
+import { person, site } from "@/content/site";
 
 /**
  * Person JSON-LD built only from verified fields. Optional fields are added
@@ -16,12 +16,6 @@ export function personJsonLd() {
     name: person.name,
     url: site.url,
     jobTitle: "Engineer and founder",
-    worksFor: {
-      "@type": "Organization",
-      name: company.name,
-      legalName: company.legalName,
-      ...(company.url ? { url: company.url } : {}),
-    },
     knowsAbout: [
       "Industrial IoT",
       "Industrial automation",

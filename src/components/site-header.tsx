@@ -1,5 +1,5 @@
 import { MobileNav } from "@/components/mobile-nav";
-import { nav, person } from "@/content/site";
+import { nav, site } from "@/content/site";
 
 export function SiteHeader() {
   return (
@@ -7,7 +7,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-10">
         <a
           href="#top"
-          className="inline-flex min-h-11 items-center gap-3 font-display text-xl text-paper"
+          className="inline-flex min-h-11 items-center gap-2 font-display text-lg sm:gap-3 sm:text-xl text-paper"
         >
           <span
             aria-hidden="true"
@@ -15,7 +15,7 @@ export function SiteHeader() {
           >
             DS
           </span>
-          <span className="sr-only md:not-sr-only">{person.name}</span>
+          <span>{site.name}</span>
         </a>
 
         <nav aria-label="Primary" className="hidden md:block">

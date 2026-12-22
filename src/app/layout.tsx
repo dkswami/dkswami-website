@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     default: site.title,
-    template: "%s | DK Swami",
+    template: "%s | DK Swami Studios",
   },
   description: site.description,
   alternates: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    siteName: person.name,
+    siteName: site.name,
     locale: site.locale,
     title: site.title,
     description: site.description,

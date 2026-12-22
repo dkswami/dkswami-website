@@ -43,7 +43,7 @@ export function MobileNav({ items }: { items: readonly NavItem[] }) {
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => setOpen((value) => !value)}
-        className="inline-flex min-h-11 min-w-11 items-center justify-center border border-line px-4 font-mono text-xs uppercase tracking-[0.18em] text-paper transition-colors hover:border-amber"
+        className="inline-flex min-h-11 min-w-11 items-center justify-center border border-[#887b69] px-3 sm:px-4 font-mono text-xs uppercase tracking-[0.18em] text-paper transition-colors hover:border-amber"
       >
         {open ? "Close" : "Menu"}
       </button>
